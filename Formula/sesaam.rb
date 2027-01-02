@@ -5,20 +5,20 @@
 class Sesaam < Formula
   desc "Your secret, your rules.\nEnd-to-end encryption and zero-knowledge architecture allows you to share your secret the way you want.\nEncrypt your secret and share the secret link with the people of your choice."
   homepage "https://github.com/sesaamapp/sesaam-cli"
-  version "1.0.0"
+  version "1.1.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sesaamapp/sesaam-cli/releases/download/v1.0.0/sesaam_Darwin_x86_64.tar.gz"
-      sha256 "f98f92264f832609208c7747b62e45ffcf4e4129c53766671a838d2b32df3571"
+      url "https://github.com/sesaamapp/sesaam-cli/releases/download/v1.1.0/sesaam_Darwin_x86_64.tar.gz"
+      sha256 "d8ffb2aae411d267a8cfe5e389ec35ee8782dbde307dbb6b5136387ea379f97a"
 
       define_method(:install) do
         bin.install "sesaam"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sesaamapp/sesaam-cli/releases/download/v1.0.0/sesaam_Darwin_arm64.tar.gz"
-      sha256 "06794ed02c31c83ee44536ed0de53b259a25e2ca3bb575003d40a7b2ace6a084"
+      url "https://github.com/sesaamapp/sesaam-cli/releases/download/v1.1.0/sesaam_Darwin_arm64.tar.gz"
+      sha256 "c71f54635909dab6aa29ac4b2871a068787db3aee0ac9a18da0818a7b232cde3"
 
       define_method(:install) do
         bin.install "sesaam"
@@ -28,15 +28,15 @@ class Sesaam < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sesaamapp/sesaam-cli/releases/download/v1.0.0/sesaam_Linux_x86_64.tar.gz"
-      sha256 "0670ae2aa82701af5eea4db8665d450eb13433e1f2e6a318437d9f572261d30f"
+      url "https://github.com/sesaamapp/sesaam-cli/releases/download/v1.1.0/sesaam_Linux_x86_64.tar.gz"
+      sha256 "91b7aeb46b3b338f106a560efa4f1523ed88a6537d8948dfb7c1a998e6ac92c9"
       define_method(:install) do
         bin.install "sesaam"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sesaamapp/sesaam-cli/releases/download/v1.0.0/sesaam_Linux_arm64.tar.gz"
-      sha256 "8baa3323244d45460e466306a8a7a6ea86c2761ee2dd914d98564e8a5afb224b"
+      url "https://github.com/sesaamapp/sesaam-cli/releases/download/v1.1.0/sesaam_Linux_arm64.tar.gz"
+      sha256 "aca8aa6fe9609ae69650e719e08e0f165c89a6c4377514b21a9038d611201f42"
       define_method(:install) do
         bin.install "sesaam"
       end
